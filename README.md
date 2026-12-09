@@ -118,3 +118,8 @@ NOW()
 DATEDIF()
 EOMONTH()
 ```
+
+## Author
+
+**Ujjval Patel**  
+Aspiring Data Analyst
