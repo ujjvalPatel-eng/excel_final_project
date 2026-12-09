@@ -53,7 +53,7 @@ The dataset contains transaction-level information including:
 | Customer_Since | Customer registration/joining date |
 | Total_Amount | Total transaction value |
 
-The dataset contains products from categories such as Electronics, Appliances, and Furniture. :contentReference[oaicite:1]{index=1}
+The dataset contains products from categories such as Electronics, Appliances, and Furniture.
 
 ---
 
@@ -81,7 +81,7 @@ The functions implemented include:
 - `TODAY()`
 - `NOW()`
 - `DATEDIF()`
-- `EOMONTH()` :contentReference[oaicite:2]{index=2}
+- `EOMONTH()`
 
 ### Dashboard
 
@@ -98,11 +98,11 @@ The dashboard includes:
 - Revenue analysis
 - Storytelling insights
 
-The dashboard also includes Region and Customer Segment filters. :contentReference[oaicite:3]{index=3}
+The dashboard also includes Region and Customer Segment filters.
 
 ### Project Instructions
 
-Contains the requirements and objectives for the project, including the required Excel functions, analysis techniques, visualizations, and dashboard components. :contentReference[oaicite:4]{index=4}
+Contains the requirements and objectives for the project, including the required Excel functions, analysis techniques, visualizations, and dashboard components.
 
 ---
 
@@ -117,3 +117,4 @@ TODAY()
 NOW()
 DATEDIF()
 EOMONTH()
+```
